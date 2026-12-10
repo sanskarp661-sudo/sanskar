@@ -5,187 +5,194 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sanskar Patni — ERP Functional Consultant</title>
   <meta name="description" content="Sanskar Patni is an ERP Functional Consultant who turns business processes into well-configured, well-adopted ERP systems." />
+  <meta name="theme-color" content="#08090d" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <div class="progress" aria-hidden="true"></div>
+  <div class="bg" aria-hidden="true">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+    <div class="grid-lines"></div>
+  </div>
+
   <header class="nav">
-    <a href="#top" class="brand">Sanskar Patni</a>
-    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">Menu</button>
+    <a href="#top" class="brand"><span class="mark">SP</span>Sanskar Patni</a>
     <nav class="nav-links">
       <a href="#about">About</a>
       <a href="#expertise">Expertise</a>
       <a href="#approach">Approach</a>
       <a href="#services">Services</a>
-      <a href="#contact" class="nav-cta">Get in touch</a>
     </nav>
+    <a href="#contact" class="nav-cta">Let's talk <span>→</span></a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
   </header>
 
   <main id="top">
     <!-- HERO -->
     <section class="hero">
       <div class="hero-text">
-        <p class="eyebrow">ERP Functional Consultant</p>
-        <h1>I turn how your business <em>actually</em> works into an ERP that works with it.</h1>
-        <p class="lede">I'm Sanskar Patni. I sit between the business and the system — mapping processes, configuring modules and guiding teams from requirement workshop to go-live and beyond.</p>
+        <span class="pill"><span class="dot"></span>ERP Functional Consultant</span>
+        <h1>Turning business processes into <span class="serif grad">seamless ERP</span> systems.</h1>
+        <p class="lede">I'm Sanskar Patni. I bridge the gap between business and technology — mapping processes, configuring modules and guiding teams from the first workshop to go-live and beyond.</p>
         <div class="hero-actions">
-          <a href="#contact" class="btn btn-primary">Start a conversation</a>
-          <a href="#approach" class="btn btn-ghost">How I work</a>
+          <a href="#contact" class="btn btn-primary">Start a conversation <span>→</span></a>
+          <a href="#approach" class="btn btn-glass">How I work</a>
         </div>
       </div>
 
-      <div class="flow" aria-label="An order-to-cash process flowing into the general ledger">
+      <div class="flow glass spot" aria-label="A procure-to-pay process flowing into the general ledger">
         <div class="flow-head">
-          <span>PROCESS FLOW</span><span>O2C · P2P · R2R</span>
+          <span class="dots"><i></i><i></i><i></i></span>
+          <span>procure_to_pay.flow</span>
         </div>
         <ol class="flow-steps">
-          <li><span class="code">PR</span><span class="label">Purchase requisition</span><span class="status ok">Approved</span></li>
-          <li><span class="code">PO</span><span class="label">Purchase order</span><span class="status ok">Released</span></li>
-          <li><span class="code">GRN</span><span class="label">Goods receipt</span><span class="status ok">Posted</span></li>
-          <li><span class="code">INV</span><span class="label">Vendor invoice</span><span class="status ok">3-way match</span></li>
+          <li><span class="code">PR</span><span class="label">Purchase requisition</span><span class="status">Approved</span></li>
+          <li><span class="code">PO</span><span class="label">Purchase order</span><span class="status">Released</span></li>
+          <li><span class="code">GRN</span><span class="label">Goods receipt</span><span class="status">Posted</span></li>
+          <li><span class="code">INV</span><span class="label">Vendor invoice</span><span class="status">3-way match</span></li>
           <li><span class="code">GL</span><span class="label">General ledger</span><span class="status live">Reconciled</span></li>
         </ol>
-        <p class="flow-foot">Every document, traceable. Every posting, explained.</p>
+        <div class="flow-foot"><span class="bar"><i></i></span><span>Every document traceable</span></div>
       </div>
     </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <span>Record to Report</span><b>✦</b><span>Procure to Pay</span><b>✦</b><span>Order to Cash</span><b>✦</b><span>Plan to Produce</span><b>✦</b><span>Fit-Gap Analysis</span><b>✦</b><span>Data Migration</span><b>✦</b><span>UAT</span><b>✦</b><span>Go-Live</span><b>✦</b>
+        <span>Record to Report</span><b>✦</b><span>Procure to Pay</span><b>✦</b><span>Order to Cash</span><b>✦</b><span>Plan to Produce</span><b>✦</b><span>Fit-Gap Analysis</span><b>✦</b><span>Data Migration</span><b>✦</b><span>UAT</span><b>✦</b><span>Go-Live</span><b>✦</b>
+      </div>
+    </div>
 
     <!-- ABOUT -->
-    <section id="about" class="section about">
-      <h2 class="section-title"><span class="num">01</span>About</h2>
-      <div class="about-body">
-        <p class="big">An ERP is only as good as the business understanding behind its configuration.</p>
-        <p>As a functional consultant, my job is to understand the "why" behind every process — how an order is taken, how stock moves, how money is booked — and translate it into a system design the business can trust. I gather requirements, run fit-gap analysis, configure the solution, write functional specifications for the technical team, test end-to-end and train the people who will use it every day.</p>
-        <p>I care about clean master data, sensible controls and documentation that still makes sense a year after go-live.</p>
+    <section id="about" class="section">
+      <div class="label-row"><span class="kicker">01 — About</span></div>
+      <div class="about">
+        <h2>An ERP is only as good as the <span class="serif grad">business understanding</span> behind it.</h2>
+        <div class="about-body">
+          <p>As a functional consultant, my job is to understand the <em>why</em> behind every process — how an order is taken, how stock moves, how money is booked — and translate it into a system design the business can trust.</p>
+          <p>I gather requirements, run fit-gap analysis, configure the solution, write functional specifications, test end-to-end and train the people who use it every day. I care about clean master data, sensible controls and documentation that still makes sense a year after go-live.</p>
+        </div>
       </div>
     </section>
 
-    <!-- EXPERTISE -->
+    <!-- EXPERTISE (bento) -->
     <section id="expertise" class="section">
-      <h2 class="section-title"><span class="num">02</span>Functional expertise</h2>
-      <div class="grid modules">
-        <article class="card">
+      <div class="label-row"><span class="kicker">02 — Expertise</span></div>
+      <h2 class="section-h">Functional areas I work across</h2>
+      <div class="bento">
+        <article class="tile glass spot t-wide">
           <span class="tag">R2R</span>
           <h3>Finance &amp; Accounting</h3>
-          <p>Chart of accounts, general ledger, accounts payable &amp; receivable, asset accounting, period-end closing and taxation setup.</p>
+          <p>Chart of accounts, general ledger, payables &amp; receivables, asset accounting, period-end closing and tax setup.</p>
+          <div class="ledger" aria-hidden="true">
+            <div><span>Dr</span><span>Inventory</span><span>12,400.00</span></div>
+            <div><span>Cr</span><span>GR/IR Clearing</span><span>12,400.00</span></div>
+          </div>
         </article>
-        <article class="card">
+        <article class="tile glass spot">
           <span class="tag">P2P</span>
           <h3>Procurement</h3>
-          <p>Purchase requisitions, approval workflows, vendor management, purchase orders, goods receipt and invoice verification.</p>
+          <p>Requisitions, approval workflows, vendor management, POs, goods receipt and invoice verification.</p>
         </article>
-        <article class="card">
+        <article class="tile glass spot">
           <span class="tag">O2C</span>
           <h3>Sales &amp; Distribution</h3>
-          <p>Quotations, sales orders, pricing, delivery, billing, credit control and customer master data.</p>
+          <p>Quotations, orders, pricing, delivery, billing and credit control.</p>
         </article>
-        <article class="card">
+        <article class="tile glass spot">
           <span class="tag">INV</span>
           <h3>Inventory &amp; Warehouse</h3>
-          <p>Item masters, stock movements, valuation, batch &amp; serial tracking, transfers and physical inventory.</p>
+          <p>Item masters, stock movements, valuation, batch &amp; serial tracking and stock counts.</p>
         </article>
-        <article class="card">
+        <article class="tile glass spot">
           <span class="tag">MFG</span>
           <h3>Production Planning</h3>
-          <p>Bills of material, routings, MRP runs, work orders and shop-floor confirmations.</p>
+          <p>Bills of material, routings, MRP runs, work orders and confirmations.</p>
         </article>
-        <article class="card">
+        <article class="tile glass spot t-wide t-full">
           <span class="tag">RPT</span>
           <h3>Reporting &amp; Analytics</h3>
           <p>Operational and financial reports, KPI definitions and dashboards that answer the questions management actually asks.</p>
+          <div class="bars" aria-hidden="true"><i style="--h:40%"></i><i style="--h:62%"></i><i style="--h:48%"></i><i style="--h:78%"></i><i style="--h:66%"></i><i style="--h:90%"></i><i style="--h:84%"></i></div>
         </article>
       </div>
     </section>
 
     <!-- APPROACH -->
-    <section id="approach" class="section approach">
-      <h2 class="section-title"><span class="num">03</span>How I work</h2>
+    <section id="approach" class="section">
+      <div class="label-row"><span class="kicker">03 — Approach</span></div>
+      <h2 class="section-h">From first workshop to <span class="serif grad">go-live</span></h2>
       <ol class="phases">
-        <li>
-          <span class="phase-num">Phase 1</span>
-          <h3>Discover</h3>
-          <p>Workshops with process owners to document the as-is, pain points and must-haves.</p>
-        </li>
-        <li>
-          <span class="phase-num">Phase 2</span>
-          <h3>Design</h3>
-          <p>Fit-gap analysis, to-be process maps and a solution blueprint signed off by the business.</p>
-        </li>
-        <li>
-          <span class="phase-num">Phase 3</span>
-          <h3>Build</h3>
-          <p>Configuration, functional specs for custom work, and master data migration templates.</p>
-        </li>
-        <li>
-          <span class="phase-num">Phase 4</span>
-          <h3>Test</h3>
-          <p>Unit, integration and user acceptance testing with real scenarios — not just the happy path.</p>
-        </li>
-        <li>
-          <span class="phase-num">Phase 5</span>
-          <h3>Go-live &amp; support</h3>
-          <p>Cutover planning, end-user training, hypercare and continuous improvement.</p>
-        </li>
+        <li class="glass spot"><span class="n">01</span><h3>Discover</h3><p>Workshops with process owners to capture the as-is, pain points and must-haves.</p></li>
+        <li class="glass spot"><span class="n">02</span><h3>Design</h3><p>Fit-gap analysis, to-be process maps and a blueprint signed off by the business.</p></li>
+        <li class="glass spot"><span class="n">03</span><h3>Build</h3><p>Configuration, functional specs for custom work and data migration templates.</p></li>
+        <li class="glass spot"><span class="n">04</span><h3>Test</h3><p>Unit, integration and UAT with real scenarios — not just the happy path.</p></li>
+        <li class="glass spot"><span class="n">05</span><h3>Go-live</h3><p>Cutover, end-user training, hypercare and continuous improvement.</p></li>
       </ol>
     </section>
 
     <!-- SERVICES -->
     <section id="services" class="section">
-      <h2 class="section-title"><span class="num">04</span>What I can help with</h2>
+      <div class="label-row"><span class="kicker">04 — Services</span></div>
+      <h2 class="section-h">What I can help with</h2>
       <div class="services">
-        <div class="service">
+        <div class="service glass spot">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.5 5.5 21l2-7.5L2 9h7z"/></svg>
           <h3>New implementations</h3>
           <p>End-to-end functional ownership of a new ERP rollout, from blueprint to hypercare.</p>
         </div>
-        <div class="service">
+        <div class="service glass spot">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>
           <h3>Process optimisation</h3>
-          <p>Reviewing an existing system to remove workarounds, manual steps and spreadsheets on the side.</p>
+          <p>Removing workarounds, manual steps and the spreadsheets that live on the side.</p>
         </div>
-        <div class="service">
+        <div class="service glass spot">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>
           <h3>Support &amp; enhancements</h3>
-          <p>Resolving functional issues, handling change requests and keeping configuration aligned with the business.</p>
+          <p>Resolving functional issues, handling change requests and keeping configuration aligned.</p>
         </div>
-        <div class="service">
+        <div class="service glass spot">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h12a4 4 0 014 4v12H8a4 4 0 01-4-4z"/><path d="M8 9h8M8 13h6"/></svg>
           <h3>Training &amp; documentation</h3>
           <p>User manuals, SOPs and hands-on training so teams are confident from day one.</p>
         </div>
       </div>
 
       <div class="skills">
-        <h3>Core skills</h3>
+        <span class="kicker">Core skills</span>
         <ul>
-          <li>Requirement gathering</li>
-          <li>Fit-gap analysis</li>
-          <li>Business process mapping</li>
-          <li>Functional specifications</li>
-          <li>Module configuration</li>
-          <li>Data migration</li>
-          <li>UAT &amp; test scripts</li>
-          <li>End-user training</li>
-          <li>Stakeholder management</li>
-          <li>Post go-live support</li>
+          <li>Requirement gathering</li><li>Fit-gap analysis</li><li>Business process mapping</li>
+          <li>Functional specifications</li><li>Module configuration</li><li>Data migration</li>
+          <li>UAT &amp; test scripts</li><li>End-user training</li><li>Stakeholder management</li><li>Post go-live support</li>
         </ul>
       </div>
     </section>
 
     <!-- CONTACT -->
-    <section id="contact" class="section contact">
-      <p class="eyebrow">Contact</p>
-      <h2>Planning an ERP project, or fixing one?</h2>
-      <p class="lede">Tell me a little about your business and where the system is getting in the way. I'll get back to you.</p>
-      <div class="contact-links">
-        <!-- Replace the placeholders below with your real details -->
-        <a class="btn btn-light" href="mailto:hello@example.com">hello@example.com</a>
-        <a class="btn btn-outline" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn btn-outline" href="https://github.com/sanskarp661-sudo" target="_blank" rel="noopener">GitHub</a>
+    <section id="contact" class="section">
+      <div class="contact">
+        <span class="pill"><span class="dot"></span>Open to new projects</span>
+        <h2>Planning an ERP project, <span class="serif grad">or fixing one?</span></h2>
+        <p class="lede">Tell me a little about your business and where the system is getting in the way. I'll get back to you.</p>
+        <div class="contact-links">
+          <!-- Replace the placeholders below with your real details -->
+          <a class="btn btn-primary" href="mailto:hello@example.com">hello@example.com <span>→</span></a>
+          <a class="btn btn-glass" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-glass" href="https://github.com/sanskarp661-sudo" target="_blank" rel="noopener">GitHub</a>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
     <span>© <span id="year"></span> Sanskar Patni</span>
-    <span>ERP Functional Consultant</span>
+    <a href="#top">Back to top ↑</a>
   </footer>
 
   <script src="script.js"></script>
